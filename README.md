@@ -20,3 +20,9 @@ pnpm test
 # or
 npm test
 ```
+
+## Branch `repro/nuxt-e1005`
+
+This branch adds `app/plugins/broken.client.ts`, a client plugin that throws
+`Plugin initialization exploded`. The test still passes, while stderr only
+prints `[NUXT_E1005]` without the underlying error message or stack trace.
